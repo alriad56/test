@@ -1,4 +1,4 @@
-Here are the explanations in simple terms:
+
 
 **1. Distinction between DOM selectors:**
 
